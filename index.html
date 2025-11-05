@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Larbenedi - Rescue Raise Rebuild</title>
+    <meta name="description" content="Bringing hope and healing to vulnerable women and children in Uganda and South Sudan">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Open Sans', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-white">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0">
+                    <a href="index.html" class="text-3xl font-bold text-orange-600">Larbenedi</a>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html" class="text-gray-800 hover:text-orange-600 px-3 py-2 text-sm font-semibold transition">Home</a>
+                        <a href="about.html" class="text-gray-800 hover:text-orange-600 px-3 py-2 text-sm font-semibold transition">Who We Are</a>
+                        <a href="programs.html" class="text-gray-800 hover:text-orange-600 px-3 py-2 text-sm font-semibold transition">Programs</a>
+                        <a href="get-involved.html" class="text-gray-800 hover:text-orange-600 px-3 py-2 text-sm font-semibold transition">Get Involved</a>
+                        <a href="#contact" class="text-gray-800 hover:text-orange-600 px-3 py-2 text-sm font-semibold transition">Contact</a>
+                    </div>
+                </div>
+                <div class="hidden md:block">
+                    <a href="#donate" class="bg-orange-600 text-white px-6 py-3 rounded-full font-semibold hover:bg-orange-700 transition">Donate Now</a>
+                </div>
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-gray-800 hover:text-orange-600 focus:outline-none">
+                        <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="index.html" class="block text-gray-800 hover:text-orange-600 px-3 py-2 text-base font-semibold">Home</a>
+                <a href="about.html" class="block text-gray-800 hover:text-orange-600 px-3 py-2 text-base font-semibold">Who We Are</a>
+                <a href="programs.html" class="block text-gray-800 hover:text-orange-600 px-3 py-2 text-base font-semibold">Programs</a>
+                <a href="get-involved.html" class="block text-gray-800 hover:text-orange-600 px-3 py-2 text-base font-semibold">Get Involved</a>
+                <a href="#contact" class="block text-gray-800 hover:text-orange-600 px-3 py-2 text-base font-semibold">Contact</a>
+                <a href="#donate" class="block bg-orange-600 text-white px-3 py-2 rounded-lg font-semibold text-center mt-2">Donate Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-20 bg-gradient-to-br from-orange-50 to-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 lg:py-32">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h1 class="text-5xl lg:text-6xl font-bold text-gray-900 mb-6 leading-tight">
+                        <span class="text-orange-600">Rescue</span><br>
+                        <span class="text-blue-600">Raise</span><br>
+                        <span class="text-green-600">Rebuild</span>
+                    </h1>
+                    <p class="text-xl text-gray-600 mb-8 leading-relaxed">
+                        Bringing hope and healing to vulnerable women and children in Uganda and South Sudan
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#donate" class="bg-orange-600 text-white px-8 py-4 rounded-full font-semibold hover:bg-orange-700 transition text-center text-lg">
+                            Make a Difference
+                        </a>
+                        <a href="about.html" class="bg-white text-orange-600 border-2 border-orange-600 px-8 py-4 rounded-full font-semibold hover:bg-orange-50 transition text-center text-lg">
+                            Learn More
+                        </a>
+                    </div>
+                </div>
+                <div class="relative">
+                    <div class="bg-gradient-to-br from-orange-400 to-orange-600 rounded-3xl shadow-2xl h-96 flex items-center justify-center">
+                        <div class="text-center text-white p-8">
+                            <svg class="w-32 h-32 mx-auto mb-4" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M9 6a3 3 0 11-6 0 3 3 0 016 0zM17 6a3 3 0 11-6 0 3 3 0 016 0zM12.93 17c.046-.327.07-.66.07-1a6.97 6.97 0 00-1.5-4.33A5 5 0 0119 16v1h-6.07zM6 11a5 5 0 015 5v1H1v-1a5 5 0 015-5z"></path>
+                            </svg>
+                            <p class="text-2xl font-bold">Together We Can Change Lives</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Our Mission</h2>
+                <div class="w-24 h-1 bg-orange-600 mx-auto mb-6"></div>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    To rescue and raise children in a loving family and empower vulnerable women, so together, they can become leaders who impact their communities and rebuild their nation.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-20 bg-gradient-to-r from-orange-600 to-orange-700 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-12 text-center">
+                <div>
+                    <div class="text-5xl font-bold mb-4">4,000+</div>
+                    <div class="text-xl font-semibold">Children Cared For</div>
+                    <p class="mt-2 text-orange-100">Orphaned and vulnerable children given holistic care</p>
+                </div>
+                <div>
+                    <div class="text-5xl font-bold mb-4">3,000+</div>
+                    <div class="text-xl font-semibold">Women Empowered</div>
+                    <p class="mt-2 text-orange-100">Vulnerable women restored with dignity and skills</p>
+                </div>
+                <div>
+                    <div class="text-5xl font-bold mb-4">40+</div>
+                    <div class="text-xl font-semibold">Years of Impact</div>
+                    <p class="mt-2 text-orange-100">Since 1984, transforming lives across East Africa</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs Overview -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Our Programs</h2>
+                <div class="w-24 h-1 bg-orange-600 mx-auto mb-6"></div>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Comprehensive care that transforms lives and builds futures
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Child Care -->
+                <div class="bg-white rounded-2xl shadow-lg p-8 hover:shadow-xl transition">
+                    <div class="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-orange-600" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z" clip-rule="evenodd"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Child Care</h3>
+                    <p class="text-gray-600 mb-6">
+                        Holistic, residential care for orphaned and vulnerable children in loving family-style villages with dedicated house mothers.
+                    </p>
+                    <a href="programs.html#child-care" class="text-orange-600 font-semibold hover:text-orange-700 transition">
+                        Learn More →
+                    </a>
+                </div>
+
+                <!-- Baby Watoto -->
+                <div class="bg-white rounded-2xl shadow-lg p-8 hover:shadow-xl transition">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-blue-600" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M10 2a1 1 0 011 1v1.323l3.954 1.582 1.599-.8a1 1 0 01.894 1.79l-1.233.616 1.738 5.42a1 1 0 01-.285 1.05A3.989 3.989 0 0115 15a3.989 3.989 0 01-2.667-1.019 1 1 0 01-.285-1.05l1.715-5.349L11 6.477V16h2a1 1 0 110 2H7a1 1 0 110-2h2V6.477L6.237 7.582l1.715 5.349a1 1 0 01-.285 1.05A3.989 3.989 0 015 15a3.989 3.989 0 01-2.667-1.019 1 1 0 01-.285-1.05l1.738-5.42-1.233-.617a1 1 0 01.894-1.788l1.599.799L9 4.323V3a1 1 0 011-1z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Baby Watoto</h3>
+                    <p class="text-gray-600 mb-6">
+                        Specialized program meeting the unique needs of rescued children between ages 0-2 years old with dedicated infant care.
+                    </p>
+                    <a href="programs.html#baby-watoto" class="text-blue-600 font-semibold hover:text-blue-700 transition">
+                        Learn More →
+                    </a>
+                </div>
+
+                <!-- Watoto Neighbourhood -->
+                <div class="bg-white rounded-2xl shadow-lg p-8 hover:shadow-xl transition">
+                    <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-green-600" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M13 6a3 3 0 11-6 0 3 3 0 016 0zM18 8a2 2 0 11-4 0 2 2 0 014 0zM14 15a4 4 0 00-8 0v3h8v-3zM6 8a2 2 0 11-4 0 2 2 0 014 0zM16 18v-3a5.972 5.972 0 00-.75-2.906A3.005 3.005 0 0119 15v3h-3zM4.75 12.094A5.973 5.973 0 004 15v3H1v-3a3 3 0 013.75-2.906z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Watoto Neighbourhood</h3>
+                    <p class="text-gray-600 mb-6">
+                        Empowering vulnerable women with literacy, business and practical skills, restoring dignity and creating sustainable futures.
+                    </p>
+                    <a href="programs.html#neighbourhood" class="text-green-600 font-semibold hover:text-green-700 transition">
+                        Learn More →
+                    </a>
+                </div>
+
+                <!-- Keep a Girl in School -->
+                <div class="bg-white rounded-2xl shadow-lg p-8 hover:shadow-xl transition">
+                    <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-purple-600" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M10.394 2.08a1 1 0 00-.788 0l-7 3a1 1 0 000 1.84L5.25 8.051a.999.999 0 01.356-.257l4-1.714a1 1 0 11.788 1.838L7.667 9.088l1.94.831a1 1 0 00.787 0l7-3a1 1 0 000-1.838l-7-3zM3.31 9.397L5 10.12v4.102a8.969 8.969 0 00-1.05-.174 1 1 0 01-.89-.89 11.115 11.115 0 01.25-3.762zM9.3 16.573A9.026 9.026 0 007 14.935v-3.957l1.818.78a3 3 0 002.364 0l5.508-2.361a11.026 11.026 0 01.25 3.762 1 1 0 01-.89.89 8.968 8.968 0 00-5.35 2.524 1 1 0 01-1.4 0zM6 18a1 1 0 001-1v-2.065a8.935 8.935 0 00-2-.712V17a1 1 0 001 1z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Keep a Girl in School</h3>
+                    <p class="text-gray-600 mb-6">
+                        Providing sanitary pads to help keep girls educated, ensuring they have the opportunity to fulfill their potential.
+                    </p>
+                    <a href="programs.html#keep-girl-school" class="text-purple-600 font-semibold hover:text-purple-700 transition">
+                        Learn More →
+                    </a>
+                </div>
+
+                <!-- Children's Choir -->
+                <div class="bg-white rounded-2xl shadow-lg p-8 hover:shadow-xl transition">
+                    <div class="w-16 h-16 bg-pink-100 rounded-full flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-pink-600" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M18 3a1 1 0 00-1.196-.98l-10 2A1 1 0 006 5v9.114A4.369 4.369 0 005 14c-1.657 0-3 .895-3 2s1.343 2 3 2 3-.895 3-2V7.82l8-1.6v5.894A4.37 4.37 0 0015 12c-1.657 0-3 .895-3 2s1.343 2 3 2 3-.895 3-2V3z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Children's Choir</h3>
+                    <p class="text-gray-600 mb-6">
+                        Internationally touring choirs that raise awareness and support for Africa's orphans and vulnerable women through music.
+                    </p>
+                    <a href="programs.html#choir" class="text-pink-600 font-semibold hover:text-pink-700 transition">
+                        Learn More →
+                    </a>
+                </div>
+
+                <!-- Community Impact -->
+                <div class="bg-white rounded-2xl shadow-lg p-8 hover:shadow-xl transition">
+                    <div class="w-16 h-16 bg-yellow-100 rounded-full flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-yellow-600" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z" clip-rule="evenodd"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Community Rebuilding</h3>
+                    <p class="text-gray-600 mb-6">
+                        Empowering leaders to impact their communities and rebuild their nation through education, skills, and sustainable development.
+                    </p>
+                    <a href="programs.html#community" class="text-yellow-600 font-semibold hover:text-yellow-700 transition">
+                        Learn More →
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-20 bg-gradient-to-br from-blue-600 to-blue-800 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl font-bold mb-6">Be Part of the Solution</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto">
+                Your support can transform lives and build futures for vulnerable women and children in Uganda and South Sudan.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-6 justify-center">
+                <a href="#donate" class="bg-white text-blue-600 px-8 py-4 rounded-full font-semibold hover:bg-gray-100 transition text-lg">
+                    Donate Today
+                </a>
+                <a href="get-involved.html" class="bg-transparent text-white border-2 border-white px-8 py-4 rounded-full font-semibold hover:bg-white hover:text-blue-600 transition text-lg">
+                    Get Involved
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonial Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Stories of Hope</h2>
+                <div class="w-24 h-1 bg-orange-600 mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="bg-gray-50 rounded-2xl p-8">
+                    <div class="text-orange-600 text-5xl mb-4">"</div>
+                    <p class="text-gray-700 text-lg mb-6 italic">
+                        "This organization gave me a home when I had none, education when I thought it was impossible, and hope when I had lost everything. Today, I'm not just surviving – I'm thriving and helping others."
+                    </p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-orange-600 rounded-full flex items-center justify-center text-white font-bold">
+                            S
+                        </div>
+                        <div class="ml-4">
+                            <div class="font-semibold text-gray-900">Sarah M.</div>
+                            <div class="text-gray-600 text-sm">Former Child, Now Teacher</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-50 rounded-2xl p-8">
+                    <div class="text-orange-600 text-5xl mb-4">"</div>
+                    <p class="text-gray-700 text-lg mb-6 italic">
+                        "The skills I learned changed my family's future. I now have my own business and can provide for my children. I'm no longer vulnerable – I'm empowered."
+                    </p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-green-600 rounded-full flex items-center justify-center text-white font-bold">
+                            A
+                        </div>
+                        <div class="ml-4">
+                            <div class="font-semibold text-gray-900">Agnes K.</div>
+                            <div class="text-gray-600 text-sm">Business Owner & Mother</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h3 class="text-2xl font-bold text-orange-600 mb-4">Larbenedi</h3>
+                    <p class="text-gray-400">
+                        Rescue. Raise. Rebuild.<br>
+                        Bringing hope to East Africa since 1984.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="about.html" class="text-gray-400 hover:text-orange-600 transition">Who We Are</a></li>
+                        <li><a href="programs.html" class="text-gray-400 hover:text-orange-600 transition">Programs</a></li>
+                        <li><a href="get-involved.html" class="text-gray-400 hover:text-orange-600 transition">Get Involved</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-orange-600 transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Get Involved</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#donate" class="text-gray-400 hover:text-orange-600 transition">Donate</a></li>
+                        <li><a href="#volunteer" class="text-gray-400 hover:text-orange-600 transition">Volunteer</a></li>
+                        <li><a href="#sponsor" class="text-gray-400 hover:text-orange-600 transition">Sponsor a Child</a></li>
+                        <li><a href="#partner" class="text-gray-400 hover:text-orange-600 transition">Partner With Us</a></li>
+                    </ul>
+                </div>
+                <div id="contact">
+                    <h4 class="text-lg font-semibold mb-4">Connect</h4>
+                    <div class="flex space-x-4 mb-4">
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-orange-600 transition">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"></path>
+                            </svg>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-orange-600 transition">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"></path>
+                            </svg>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-orange-600 transition">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path>
+                            </svg>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-orange-600 transition">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path>
+                            </svg>
+                        </a>
+                    </div>
+                    <p class="text-gray-400 text-sm">
+                        info@larbenedi.com
+                    </p>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 Larbenedi. All rights reserved. | Rescue. Raise. Rebuild.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (href !== '#' && href !== '#donate' && href !== '#volunteer' && href !== '#sponsor' && href !== '#partner') {
+                    const target = document.querySelector(href);
+                    if (target) {
+                        e.preventDefault();
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                        // Close mobile menu if open
+                        mobileMenu.classList.add('hidden');
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
